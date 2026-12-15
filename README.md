@@ -40,13 +40,15 @@
 
 | Категория | Навыки |
 |-----------|--------|
-| **🧪 Тестирование** | Ручное тестирование (Web/Mobile), функциональное, регрессионное, smoke-тестирование |
-| **🔧 Инструменты** | Jira, Confluence, ClickUp, Postman, Chrome DevTools, Charles, Qase.io |
-| **🗄 Базы данных** | SQL (SELECT, JOIN, WHERE, GROUP BY) |
-| **🌐 Языки** | Английский (Intermediate — чтение технической документации) |
+| **🧪 Тестирование** | Ручное тестирование (Web/Mobile), функциональное, регрессионное, smoke-тестирование, исследовательское, UI/UX, кроссплатформенное |
+| **🔧 Багрепортинг и документация** | Jira, Confluence, YouTrack, ClickUp, Qase, Testmo, GitHub |
+| **🌐 API и сеть** | Postman, Charles, Swagger |
+| **💻 Разработка и анализ** | Chrome DevTools, Android Studio, IntelliJ IDEA, VSCode |
+| **🗄 Базы данных** | SQL (SELECT, JOIN, WHERE, GROUP BY), DBeaver (знакомство) |
 | **🔀 Git** | Базовые команды (clone, commit, push, pull), работа с ветками, GitHub |
 | **🐍 Python** | Базовый синтаксис, изучение на Stepik (в процессе) |
 | **✅ Сертификация товаров** | Участие в сертификационных проверках, фиксация дефектов |
+| **🌐 Языки** | Английский (Intermediate — чтение технической документации) |
 
 ---
 
